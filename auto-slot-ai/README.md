@@ -4,6 +4,12 @@
 
 Designed and built by Dilip Kumar Raju in his own AI lab. Full story: [theproductguydilip.com/case-study/auto-slot-ai](https://theproductguydilip.com/case-study/auto-slot-ai)
 
+## Watch the 2½-minute explainer
+
+[![Auto_Slot_AI explainer video](video/explainer-poster.jpg)](video/auto-slot-ai-explainer.mp4)
+
+[Play the video](video/auto-slot-ai-explainer.mp4) · or watch it in the [case study](https://theproductguydilip.com/case-study/auto-slot-ai)
+
 ## Before and after
 
 | Before: one person did everything, every day | After: the group just chats |
@@ -41,6 +47,7 @@ Read more: [AI design](ai-design.md) · [Guardrails](guardrails.md) · [Evals an
 
 | What | File |
 |---|---|
+| Explainer video (2 min 37 s) | [video/auto-slot-ai-explainer.mp4](video/auto-slot-ai-explainer.mp4) |
 | Final AI eval, run 1 of 3 | [images/ai-eval-run8-r1.png](images/ai-eval-run8-r1.png) |
 | Final AI eval, run 2 of 3 | [images/ai-eval-run8-r2.png](images/ai-eval-run8-r2.png) |
 | Final AI eval, run 3 of 3 (3/3 passed, no flaky cases) | [images/ai-eval-run8-r3.png](images/ai-eval-run8-r3.png) |
