@@ -47,7 +47,7 @@ Read more: [AI design](ai-design.md) · [Guardrails](guardrails.md) · [Evals an
 
 | What | File |
 |---|---|
-| Explainer video (2 min 37 s) | [video/auto-slot-ai-explainer.mp4](video/auto-slot-ai-explainer.mp4) |
+| Explainer video (2 min 40 s) | [video/auto-slot-ai-explainer.mp4](video/auto-slot-ai-explainer.mp4) |
 | Final AI eval, run 1 of 3 | [images/ai-eval-run8-r1.png](images/ai-eval-run8-r1.png) |
 | Final AI eval, run 2 of 3 | [images/ai-eval-run8-r2.png](images/ai-eval-run8-r2.png) |
 | Final AI eval, run 3 of 3 (3/3 passed, no flaky cases) | [images/ai-eval-run8-r3.png](images/ai-eval-run8-r3.png) |
