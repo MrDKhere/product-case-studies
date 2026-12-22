@@ -10,6 +10,12 @@ Designed and built by Dilip Kumar Raju in his own AI lab. Full story: [theproduc
 
 [Play the video](video/auto-slot-ai-explainer.mp4) · or watch it in the [case study](https://theproductguydilip.com/case-study/auto-slot-ai)
 
+## Watch the agent at work
+
+<a href="video/agent-demo.mp4"><img src="video/agent-demo-poster.jpg" width="240" alt="Auto_Slot_AI agent demo in a test Telegram group"></a>
+
+[Play the 2½-minute demo](video/agent-demo.mp4): booking, the poll, people joining and dropping out in normal chat, free cancellation, the Splitwise split and the month-end reminder. Recorded in a test group on a test clock, with nothing booked on the real site.
+
 ## Before and after
 
 | Before: one person did everything, every day | After: the group just chats |
@@ -47,6 +53,7 @@ Read more: [AI design](ai-design.md) · [Guardrails](guardrails.md) · [Evals an
 
 | What | File |
 |---|---|
+| Agent demo in a test Telegram group (2 min 29 s) | [video/agent-demo.mp4](video/agent-demo.mp4) |
 | Explainer video (2 min 40 s) | [video/auto-slot-ai-explainer.mp4](video/auto-slot-ai-explainer.mp4) |
 | Final AI eval, run 1 of 3 | [images/ai-eval-run8-r1.png](images/ai-eval-run8-r1.png) |
 | Final AI eval, run 2 of 3 | [images/ai-eval-run8-r2.png](images/ai-eval-run8-r2.png) |
